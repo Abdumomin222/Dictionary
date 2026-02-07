@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F2F5">
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="top"
+        android:background="#51D798"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Info"
+            android:fontFamily=""
+            android:textColor="#fff"
+            android:textSize="24sp" />
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="100sp"
+            android:fontFamily="@font/sharpit"
+            android:justificationMode="inter_word"
+            android:text="\tUshbu ilova orqali inglizcha va o‘zbekcha so‘zlarni o‘zaro tarjima qilishingiz mumkin. So‘zlarni qidirishda matnli yoki ovozli qidiruvdan foydalanish mumkin.Tugma orqali ENG/UZB rejimlarini almashtirib, qaysi tilda izlashni tanlang. Har bir so‘z uchun to‘g‘ri talaffuzni eshitish imkoniyati mavjud.Sevimli so‘zlaringizni yurakcha belgisi orqali alohida saqlab, keyinroq tezda topishingiz mumkin.Ilova oddiy, qulay va tezkor — til o‘rganishda sizga yordam beradi!"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:backgroundTint="#F3F2F5"
+        android:layout_gravity="bottom"
+        app:itemIconTint="#51D798"
+        app:itemActiveIndicatorStyle="@null"
+        app:labelVisibilityMode="unlabeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:menu="@menu/menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

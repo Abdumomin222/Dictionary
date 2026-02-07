@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dictionary_nav"
+    app:startDestination="@id/homeScreen">
+
+    <fragment
+        android:id="@+id/homeScreen"
+        android:name="uz.gita.dictionary.screen.home.HomeScreen"
+        android:label="HomeScreen"
+        tools:layout="@layout/screen_dictionary">
+        <action
+            android:id="@+id/action_homeScreen_to_infoScreen"
+            app:destination="@id/infoScreen" />
+        <action
+            android:id="@+id/action_homeScreen_to_definitionScreen"
+            app:destination="@id/definitionScreen" />
+        <action
+            android:id="@+id/action_homeScreen_to_favoriteScreen"
+            app:destination="@id/favoriteScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/favoriteScreen"
+        android:name="uz.gita.dictionary.screen.favorite.FavoriteScreen"
+        android:label="FavoriteScreen"
+        tools:layout="@layout/screen_favourite"/>
+    <fragment
+        android:id="@+id/definitionScreen"
+        android:name="uz.gita.dictionary.screen.defination.DefinitionScreen"
+        android:label="DefinitionScreen"
+        tools:layout="@layout/screen_word"/>
+    <fragment
+        android:id="@+id/infoScreen"
+        android:name="uz.gita.dictionary.screen.info.InfoScreen"
+        android:label="InfoScreen"
+        tools:layout="@layout/screen_info"/>
+</navigation>
